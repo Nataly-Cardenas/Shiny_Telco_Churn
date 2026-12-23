@@ -1,5 +1,7 @@
 # Señal perdida · Telco Customer Churn
 
+**Español** · [English](README.en.md)
+
 <p align="center">
   <a href="https://z2nlvx-n0taly-c0rdenas.shinyapps.io/telco-churn/"><img src="https://raw.githubusercontent.com/Nataly-Cardenas/Nataly-Cardenas/main/assets/proyectos/telco-shiny.svg" width="100%" alt="Señal perdida: dashboard en R Shiny"/></a>
 </p>
