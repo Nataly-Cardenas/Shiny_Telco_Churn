@@ -1,14 +1,28 @@
 # Señal perdida · Telco Customer Churn
 
+<p align="center">
+  <a href="https://z2nlvx-n0taly-c0rdenas.shinyapps.io/telco-churn/"><img src="https://raw.githubusercontent.com/Nataly-Cardenas/Nataly-Cardenas/main/assets/proyectos/telco-shiny.svg" width="100%" alt="Señal perdida: dashboard en R Shiny"/></a>
+</p>
+
+<p align="center">
+  <a href="https://z2nlvx-n0taly-c0rdenas.shinyapps.io/telco-churn/"><img src="https://img.shields.io/badge/Abrir%20dashboard-2044FA?style=for-the-badge&logo=rstudioide&logoColor=white" alt="Abrir dashboard"/></a>
+  <img src="https://img.shields.io/badge/R%204.1+-0601AB?style=for-the-badge&logo=r&logoColor=white" alt="R 4.1+"/>
+  <img src="https://img.shields.io/badge/Shiny-0601AB?style=for-the-badge&logo=rstudioide&logoColor=white" alt="Shiny"/>
+  <a href="https://doi.org/10.5281/zenodo.24268653"><img src="https://img.shields.io/badge/DOI%20Zenodo-776EFE?style=for-the-badge&logo=zenodo&logoColor=white" alt="DOI Zenodo"/></a>
+</p>
+
 Dashboard interactivo en **R Shiny** para entender y anticipar el abandono de clientes de una empresa de telecomunicaciones. Recorre el proyecto completo: los datos, el análisis exploratorio, la preparación, la comparación de modelos y el modelo propio **RegionalMAPEM**. Además permite predecir en vivo la probabilidad de abandono de un cliente con los 12 modelos finales.
 
-Proyecto de **Laura S. Rivera Figueredo y Natalý A. Cárdenas Izaquita**, Ciencia de Datos, Universidad del Norte (Barranquilla, Colombia).
+[![Portada del dashboard](preview-desktop.png)](https://z2nlvx-n0taly-c0rdenas.shinyapps.io/telco-churn/)
 
-![Portada del dashboard](preview-desktop.png)
+## Las cuatro ediciones del proyecto
 
-- **Dashboard en línea:** https://z2nlvx-n0taly-c0rdenas.shinyapps.io/telco-churn/
-- **Jupyter Book del proyecto:** https://nataly-cardenas.github.io/Telco_Churn_JBook/
-- **Código del experimento:** https://github.com/Nataly-Cardenas/Telco_Churn_JBook
+| Edición | Qué encuentras | Ver en línea | Código |
+|---|---|---|---|
+| **Jupyter Book** | Experimentos, modelo propio y libro en Python | [Abrir](https://nataly-cardenas.github.io/Telco_Churn_JBook/) | [Telco_Churn_JBook](https://github.com/Nataly-Cardenas/Telco_Churn_JBook) |
+| **Bookdown** | El libro, edición en R | [Abrir](https://nataly-cardenas.github.io/Telco_Churn_Bookdown/) | [Telco_Churn_Bookdown](https://github.com/Nataly-Cardenas/Telco_Churn_Bookdown) |
+| **Dash** | Dashboard en Python con predicción en vivo | [Abrir](https://dash-telco-churn-ml.onrender.com/#inicio) | [Dash_Telco_Churn](https://github.com/Nataly-Cardenas/Dash_Telco_Churn) |
+| **Shiny** (este repositorio) | Dashboard en R con predicción en vivo | [Abrir](https://z2nlvx-n0taly-c0rdenas.shinyapps.io/telco-churn/) | [Shiny_Telco_Churn](https://github.com/Nataly-Cardenas/Shiny_Telco_Churn) |
 
 ## El problema
 
@@ -16,7 +30,8 @@ El conjunto *Telco Customer Churn* de IBM reúne, para 7,043 clientes, los servi
 
 El proyecto busca identificar a los clientes con más riesgo de irse y los factores asociados a ese riesgo, para dirigir las campañas de retención a tiempo. También evalúa, con un protocolo reproducible, si un modelo propio de combinación por regiones mejora a los modelos de referencia.
 
-**Resultado principal:** RegionalMAPEM (log-loss 0.41127) empata con el mejor modelo de referencia, la regresión logística con splines (0.41130). Ninguna prueba estadística encuentra diferencia tras la corrección de Holm.
+> [!NOTE]
+> **Resultado principal:** RegionalMAPEM (log-loss 0.41127) empata con el mejor modelo de referencia, la regresión logística con splines (0.41130). Ninguna prueba estadística encuentra diferencia tras la corrección de Holm.
 
 ## Secciones del dashboard
 
@@ -41,7 +56,7 @@ Los 12 modelos finales se entrenaron con los 5,634 clientes de desarrollo: once 
 
 Los modelos entrenados están en `artifacts/`, y `src/modelos.R` los evalúa directamente en R para la predicción en vivo. El dashboard no entrena modelos: solo los carga.
 
-## Ejecutar
+## Cómo ejecutarlo
 
 Requiere R 4.1 o superior.
 
@@ -58,7 +73,7 @@ rsconnect::deployApp(appName = "telco-churn")
 
 ## Estructura del repositorio
 
-```
+```text
 app.R                    punto de entrada
 src/
   app_ui.R, app_server.R   barra, filtros, pie y lógica del servidor
@@ -91,3 +106,10 @@ Las pruebas comprueban:
 ## Datos
 
 [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn): conjunto de muestra de IBM, publicado en Kaggle, para uso educativo y de demostración. No contiene información personal real.
+
+## Autoras
+
+- **Laura S. Rivera Figueredo** · [GitHub](https://github.com/lauraformore)
+- **Natalý A. Cárdenas Izaquita** · [GitHub](https://github.com/Nataly-Cardenas)
+
+Ciencia de Datos, Universidad del Norte, Barranquilla, Colombia.
