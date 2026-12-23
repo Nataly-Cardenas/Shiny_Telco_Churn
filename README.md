@@ -37,8 +37,7 @@ IBM's *Telco Customer Churn* dataset gathers, for 7,043 customers, the contracte
 
 The project aims to identify the customers most at risk of leaving and the factors associated with that risk, so retention campaigns can be targeted in time. It also evaluates, with a reproducible protocol, whether our own region-based combination model improves on the reference models.
 
-> [!NOTE]
-> **Main result:** RegionalMAPEM (log-loss 0.41127) ties with the best reference model, logistic regression with splines (0.41130). No statistical test finds a difference after Holm correction.
+> **Note:** **Main result:** RegionalMAPEM (log-loss 0.41127) ties with the best reference model, logistic regression with splines (0.41130). No statistical test finds a difference after Holm correction.
 
 ## Dashboard sections
 
@@ -157,8 +156,7 @@ El conjunto *Telco Customer Churn* de IBM reúne, para 7,043 clientes, los servi
 
 El proyecto busca identificar a los clientes con más riesgo de irse y los factores asociados a ese riesgo, para dirigir las campañas de retención a tiempo. También evalúa, con un protocolo reproducible, si un modelo propio de combinación por regiones mejora a los modelos de referencia.
 
-> [!NOTE]
-> **Resultado principal:** RegionalMAPEM (log-loss 0.41127) empata con el mejor modelo de referencia, la regresión logística con splines (0.41130). Ninguna prueba estadística encuentra diferencia tras la corrección de Holm.
+> **Nota:** **Resultado principal:** RegionalMAPEM (log-loss 0.41127) empata con el mejor modelo de referencia, la regresión logística con splines (0.41130). Ninguna prueba estadística encuentra diferencia tras la corrección de Holm.
 
 ## Secciones del dashboard
 
